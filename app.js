@@ -14,7 +14,7 @@ ru:{
  week:'неделя',weekOf:'неделя из 40',tri:['1-й триместр','2-й триместр','3-й триместр'],step:'этап',leftAt:'С начала этой недели до встречи',yourWeek:'Это ваша неделя сегодня',backWeek:'Вернуться к моей неделе',prep:'организм готовится',cell:'крошечная клеточка',left:'До встречи осталось',days:'дн.',
  size:'Малыш размером с',len:'Рост',wt:'Вес',cm:'см',g:'г',kg:'кг',baby:'Малыш',mom:'Мама',todo:'Важно на этой неделе',
  born:'Малыш родился!',bornS:'Переключить на календарь малыша',
- age:'Возраст',m:'мес',w:'нед',d:'дн.',skills:'Умелки этого месяца',skillsM:'Умелки',skPast:'Малыш уже подрос? Выберите прошлый месяц выше и отметьте, что он уже умеет.',skAll:'Отметить все',skDone:'отмечено',skillsS:'Отмечайте, что уже получается. Каждый малыш развивается в своём темпе.',
+ age:'Возраст',m:'мес',w:'нед',d:'дн.',skills:'Умелки этого месяца',skillsM:'Умелки',skPast:'Малыш уже подрос? Выберите прошлый месяц выше и отметьте, что он уже умеет.',skAll:'Отметить все',skDone:'отмечено',skWhen:'Когда впервые?',skUnk:'дата не указана',skAt:'в',skEarly:n=>`на ${n} мес раньше, чем в календаре`,skLate:n=>`на ${n} мес позже, чем в календаре. Каждый малыш в своём темпе`,skOn:'в срок по календарю',whoE:'раньше многих малышей',whoN:'в обычные сроки',whoL:'чуть позже обычного, это тоже бывает. Обсудите на осмотре у педиатра',whoW:(a,b)=>`окно ВОЗ: ${a}–${b} мес`,skFirst:'Впервые:',skillsS:'Отмечайте, что уже получается. Каждый малыш развивается в своём темпе.',
  nextVac:'Ближайшая прививка',allVac:'Весь календарь',lastM:'Последний замер',addM:'Добавить замер',noM:'Замеров пока нет',
  report:'Итоги недели',reportS:'Красивая сводка, которую бот будет присылать каждое воскресенье',open:'Открыть',
  weight:'Вес',height:'Рост',date:'Дата',save:'Сохранить',del:'Удалить',inNorm:'в пределах нормы ВОЗ',low:'ниже нормы ВОЗ: обсудите с педиатром',high:'выше нормы ВОЗ: обсудите с педиатром',
@@ -26,7 +26,7 @@ ru:{
  diaryTitle:'Мой дневник',diaryPh:'Что сегодня было? Первая улыбка, новый продукт, как спали…',moodQ:'Настроение',moodL:['Грустно','Так себе','Нормально','Хорошо','Прекрасно'],noEntries:'Записей пока нет. Первая запись — самая ценная.',
  settings:'Настройки',reset:'Начать заново',resetQ:'Удалить все данные на этом устройстве?',yes:'Да, удалить',no:'Отмена',editProfile:'Профиль',
  copied:'Скопировано',copy:'Скопировать текст',close:'Закрыть',
- rTitle:'Неделя',rDiary:'записей в дневнике',rSkills:'новых умелок',rVac:'прививок сделано',rNext:'Что ждёт на следующей неделе',rPdf:'В рабочей версии бот пришлёт это PDF-файлом или коротким роликом в Telegram.',
+ rTitle:'Неделя',rSkWk:'новых умелок',rNew:'Новое на этой неделе',rDiary:'записей в дневнике',rSkills:'новых умелок',rVac:'прививок сделано',rNext:'Что ждёт на следующей неделе',rPdf:'В рабочей версии бот пришлёт это PDF-файлом или коротким роликом в Telegram.',
  proto:'Прототип. Тексты ждут проверки врача.',
  weeksTitle:'Беременность по неделям',stage:'Что происходит',forMom:'Маме',checks:'Обследования',
  mdNote:'Продукт 6+. Перед введением посоветуйтесь с педиатром.'
@@ -41,7 +41,7 @@ uz:{
  week:'hafta',weekOf:'hafta, 40 tadan',tri:['1-trimestr','2-trimestr','3-trimestr'],step:'bosqiç',leftAt:'Şu hafta boşidan uçraşuvgaça',yourWeek:'Bugun sizning haftangiz',backWeek:'Mening haftamga qaytiş',prep:'organizm tayyorlanmoqda',cell:'jajji hujayra',left:'Uçraşuvgaça qoldi',days:'kun',
  size:'Çaqaloq kattaligi',len:'Böyi',wt:'Vazni',cm:'sm',g:'g',kg:'kg',baby:'Çaqaloq',mom:'Ona',todo:'Şu haftada muhim',
  born:'Çaqaloq tuğildi!',bornS:'Çaqaloq taqvimiga ötiş',
- age:'Yoşi',m:'oy',w:'hafta',d:'kun',skills:'Şu oyning könikmalari',skillsM:'Könikmalar',skPast:'Çaqaloq allaqaçon ulğaydimi? Yuqorida ötgan oyni tanlang va u nimalarni uddalashini belgilang.',skAll:'Hammasini belgilash',skDone:'belgilandi',skillsS:'Nima uddalayotganini belgilang. Har bir çaqaloq öz sur’atida rivojlanadi.',
+ age:'Yoşi',m:'oy',w:'hafta',d:'kun',skills:'Şu oyning könikmalari',skillsM:'Könikmalar',skPast:'Çaqaloq allaqaçon ulğaydimi? Yuqorida ötgan oyni tanlang va u nimalarni uddalashini belgilang.',skAll:'Hammasini belgilash',skDone:'belgilandi',skWhen:'Qaçon birinçi marta?',skUnk:'sana körsatilmagan',skAt:'',skEarly:n=>`taqvimdagidan ${n} oy oldinroq`,skLate:n=>`taqvimdagidan ${n} oy keyinroq. Har bir çaqaloq öz sur’atida rivojlanadi`,skOn:'taqvim böyiça öz vaqtida',whoE:'köp çaqaloqlardan oldinroq',whoN:'odatiy muddatlarda',whoL:'odatdagidan biroz keyinroq, bu ham boladi. Pediatr körigida maslahatlaşing',whoW:(a,b)=>`JSST oynasi: ${a}–${b} oy`,skFirst:'Birinçi marta:',skillsS:'Nima uddalayotganini belgilang. Har bir çaqaloq öz sur’atida rivojlanadi.',
  nextVac:'Navbatdagi emlaş',allVac:'Butun taqvim',lastM:'Oxirgi ölçov',addM:'Ölçov qöşiş',noM:'Hali ölçovlar yöq',
  report:'Hafta yakunlari',reportS:'Bot har yakşanba yuboradigan çiroyli xulosa',open:'Oçiş',
  weight:'Vazn',height:'Böy',date:'Sana',save:'Saqlaş',del:'Öçiriş',inNorm:'JSST meyori doirasida',low:'JSST meyoridan past: pediatr bilan maslahatlaşing',high:'JSST meyoridan yuqori: pediatr bilan maslahatlaşing',
@@ -53,7 +53,7 @@ uz:{
  diaryTitle:'Mening kundaligim',diaryPh:'Bugun nima böldi? Birinçi tabassum, yangi mahsulot, qanday uxladik…',moodQ:'Kayfiyat',moodL:['Ğamgin','Unçalik emas','Yaxşi','Juda yaxşi','Ajoyib'],noEntries:'Hali yozuvlar yöq. Birinçi yozuv eng qimmatlisi.',
  settings:'Sozlamalar',reset:'Qaytadan boşlaş',resetQ:'Şu qurilmadagi barça ma’lumotlar öçirilsinmi?',yes:'Ha, öçirilsin',no:'Bekor qiliş',editProfile:'Profil',
  copied:'Nusxa olindi',copy:'Matndan nusxa oliş',close:'Yopiş',
- rTitle:'Hafta',rDiary:'ta kundalik yozuvi',rSkills:'ta yangi könikma',rVac:'ta emlaş qilindi',rNext:'Keyingi haftada nima kutmoqda',rPdf:'Işçi versiyada bot buni Telegramda PDF fayl yoki qisqa video qilib yuboradi.',
+ rTitle:'Hafta',rSkWk:'yangi könikma',rNew:'Bu hafta yangilik',rDiary:'ta kundalik yozuvi',rSkills:'ta yangi könikma',rVac:'ta emlaş qilindi',rNext:'Keyingi haftada nima kutmoqda',rPdf:'Işçi versiyada bot buni Telegramda PDF fayl yoki qisqa video qilib yuboradi.',
  proto:'Prototip. Matnlar şifokor tekşiruvini kutmoqda.',
  weeksTitle:'Homiladorlik haftama-hafta',stage:'Nima bölyapti',forMom:'Onaga',checks:'Tekşiruvlar',
  mdNote:'Mahsulot 6+. Kiritişdan oldin pediatr bilan maslahatlaşing.'
@@ -86,6 +86,9 @@ const STAGE=[
 /* milestones by month */
 const SK={ru:{1:['Ненадолго поднимает голову, лёжа на животе','Смотрит на лицо мамы'],2:['Улыбается в ответ','Гулит: «агу»'],3:['Уверенно держит голову','Следит глазами за игрушкой','Тянет ручки к игрушке'],4:['Смеётся вслух','Переворачивается со спины на бок'],5:['Хватает игрушку и тянет в рот','Переворачивается на живот'],6:['Сидит с опорой','Лепечет «ба-ба», «ма-ма»','Интересуется едой взрослых'],7:['Сидит без опоры','Перекладывает игрушку из руки в руку'],8:['Ползает','Откликается на имя'],9:['Встаёт, держась за опору','Машет «пока-пока»'],10:['Ходит вдоль опоры','Берёт мелкие предметы двумя пальцами'],11:['Стоит без опоры несколько секунд','Понимает простые просьбы'],12:['Первые шаги','Первые слова: «мама», «дай»']},
 uz:{1:['Qorni bilan yotganda boşini qisqa vaqt kötaradi','Onasining yuziga qaraydi'],2:['Javoban jilmayadi','Ğuldiraydi: «ağu»'],3:['Boşini işonçli tutadi','Öyinçoqni köz bilan kuzatadi','Öyinçoqqa qöl uzatadi'],4:['Ovoz çiqarib kuladi','Orqasidan yonboşiga ağdariladi'],5:['Öyinçoqni uşlab oğziga oladi','Qorniga ağdariladi'],6:['Suyançiq bilan ötiradi','«ba-ba», «ma-ma» deb ğödiraydi','Kattalar ovqatiga qiziqadi'],7:['Suyançiqsiz ötiradi','Öyinçoqni bir qöldan ikkinçisiga ötkazadi'],8:['Emaklaydi','Ismiga javob beradi'],9:['Suyançiqqa uşlanib turadi','«xayr» deb qöl siltaydi'],10:['Suyançiq böylab yuradi','Mayda narsalarni ikki barmoği bilan oladi'],11:['Bir necha soniya suyançiqsiz turadi','Oddiy iltimoslarni tuşunadi'],12:['Birinçi qadamlar','Birinçi sözlar: «ona», «ber»']}};
+
+/* WHO MGRS motor milestone windows, months (1st-99th pct), Acta Paediatr 2006 */
+const WHOW={'7-0':[3.8,9.2],'8-0':[5.2,13.5],'9-0':[4.8,11.4],'10-0':[5.9,13.7],'11-0':[6.9,16.9],'12-0':[8.2,17.6]};
 
 /* vaccines: days after birth, codes, ru, uz */
 const VAC=[[0,'ВГВ-1','Гепатит B','Gepatit B'],[3,'БЦЖ','Туберкулёз','Sil'],[61,'Пента-1 · ОПВ-1 · Рота-1 · Пневмо-1','Дифтерия, коклюш, столбняк, гепатит B, Hib, полиомиелит, ротавирус, пневмококк','Difteriya, kökyötal, qoqşol, gepatit B, Hib, poliomiyelit, rotavirus, pnevmokokk'],[91,'Пента-2 · ОПВ-2 · Рота-2 · Пневмо-2','Вторая доза тех же прививок','Şu emlaşlarning ikkinçi dozasi'],[122,'Пента-3 · ОПВ-3 · Рота-3 · ИПВ-1','Третья доза и первая инактивированная полио','Uçinçi doza va birinçi inaktivlangan polio'],[274,'ИПВ-2','Полиомиелит','Poliomiyelit'],[365,'КПК-1 · Пневмо-3','Корь, паротит, краснуха, пневмококк','Qizamiq, tepki, qizilça, pnevmokokk'],[487,'АКДС-4 · ОПВ-4','Дифтерия, коклюш, столбняк, полиомиелит','Difteriya, kökyötal, qoqşol, poliomiyelit'],[2191,'КПК-2','Корь, паротит, краснуха','Qizamiq, tepki, qizilça'],[2557,'АДС-М · ОПВ-5','Дифтерия, столбняк, полиомиелит','Difteriya, qoqşol, poliomiyelit'],[3287,'ВПЧ','Вирус папилломы человека (девочки)','Odam papillomavirusi (qizlar)'],[5844,'АДС-М','Дифтерия, столбняк','Difteriya, qoqşol']];
@@ -215,12 +218,19 @@ function lastMeas(){return [...S.meas].sort((a,b)=>a.d<b.d?-1:1).pop()}
 function zText(kind,ageM,val){const tb=WHO[(kind=='w'?'wfa_':'lhfa_')+(S.sex=='boy'?'boys':'girls')];const r=tb[Math.min(36,Math.round(ageM))];if(!r)return'';return val<r[0]?t().low:val>r[2]?t().high:t().inNorm}
 function mAge(d){return dd(pd(S.bd),pd(d))/30.4375}
 
+const skDate=k=>typeof S.skills[k]=='string'?S.skills[k]:'';
+function ageAt(dt){const b=pd(S.bd),e=pd(dt),n=dd(b,e);let m=(e.getFullYear()-b.getFullYear())*12+e.getMonth()-b.getMonth();if(e.getDate()<b.getDate())m--;m=Math.max(0,m);const r=dd(new Date(b.getFullYear(),b.getMonth()+m,b.getDate()),e);return {n,m,txt:`${m} ${t().m}${r>0?' '+r+' '+t().d:''}`}}
+function skNote(k){const x=t(),d=skDate(k);if(!d)return `<span class="sub">${x.skUnk}</span>`;
+ const a=ageAt(d),mon=+k.split('-')[0],mo=a.n/30.44,w=WHOW[k];
+ let rel=mo<mon-1?x.skEarly(Math.round(mon-1-mo)||1):mo>=mon+1?x.skLate(Math.floor(mo-mon)||1):x.skOn;
+ if(w)rel=(mo<w[0]?x.whoE:mo>w[1]?x.whoL:x.whoN)+` (${x.whoW(Math.floor(w[0]),Math.ceil(w[1]))})`;
+ return `<span class="sub"><b>${x.skAt} ${a.txt}</b> · ${rel}</span>`}
 function skillsCard(cur){
- const x=t(),sm=skM&&skM<=cur?skM:cur,sk=SK[S.lang][sm]||[];
+ const x=t(),sm=skM||cur,sk=SK[S.lang][sm]||[];
  const cnt=k=>(SK[S.lang][k]||[]).filter((_,i)=>S.skills[k+'-'+i]).length;
  const past=Array.from({length:cur-1},(_,i)=>i+1),noPast=cur>1&&past.every(k=>!cnt(k));
- const chips=cur>1?`<div class="months">${Array.from({length:cur},(_,i)=>i+1).map(k=>{const n=(SK[S.lang][k]||[]).length,c=cnt(k);return `<button data-skm="${k}" class="${k==sm?'on':''}">${k} ${x.m}${c?` · ${c}/${n}`:''}</button>`}).join('')}</div>`:'';
- return `<div class="card"><h3>${sm==cur?x.skills:x.skillsM} · ${sm} ${x.m}</h3><p class="sub">${x.skillsS}</p>${chips}${noPast&&sm==cur?`<p class="sub" style="background:var(--yl);border-radius:12px;padding:8px 10px">${x.skPast}</p>`:''}<ul class="clean">${sk.map((s,i)=>{const k=sm+'-'+i;return `<li><input type="checkbox" class="chk" id="sk${k}" data-skill="${k}" ${S.skills[k]?'checked':''}><label for="sk${k}">${s}</label></li>`}).join('')}</ul>${sm<cur&&cnt(sm)<sk.length?`<button class="btn ghost" data-skall="${sm}" style="margin-top:8px">${x.skAll}</button>`:''}</div>`;
+ const chips=`<div class="months">${Array.from({length:12},(_,i)=>i+1).map(k=>{const n=(SK[S.lang][k]||[]).length,c=cnt(k);return `<button data-skm="${k}" class="${k==sm?'on':''}">${k} ${x.m}${c?` · ${c}/${n}`:''}</button>`}).join('')}</div>`;
+ return `<div class="card"><h3>${sm==cur?x.skills:x.skillsM} · ${sm} ${x.m}</h3><p class="sub">${x.skillsS}</p>${chips}${noPast&&sm==cur?`<p class="sub" style="background:var(--yl);border-radius:12px;padding:8px 10px">${x.skPast}</p>`:''}<ul class="clean">${sk.map((s,i)=>{const k=sm+'-'+i;return `<li style="flex-wrap:wrap"><input type="checkbox" class="chk" id="sk${k}" data-skill="${k}" ${S.skills[k]?'checked':''}><label for="sk${k}">${s}</label>${S.skills[k]?`<div class="sknote"><label class="sub" for="skd${k}">${x.skFirst}</label> <input type="date" class="vd" id="skd${k}" data-skdate="${k}" value="${esc(skDate(k))}" min="${esc(S.bd)}" max="${iso(today())}"><div>${skNote(k)}</div></div>`:''}</li>`}).join('')}</ul>${sm<cur&&cnt(sm)<sk.length?`<button class="btn ghost" data-skall="${sm}" style="margin-top:8px">${x.skAll}</button>`:''}</div>`;
 }
 function babyHome(){
  const x=t(),m=ageMonths(),days=ageDays(),wks=Math.floor(days/7),mm=Math.min(12,Math.max(1,m+1));
@@ -329,14 +339,15 @@ function food(){
 }
 
 const MOODS=['😔','😐','🙂','😊','🥰'];
+function skEvents(){if(S.mode!='baby')return [];return Object.keys(S.skills).filter(skDate).map(k=>{const [m,i]=k.split('-');return {k,d:skDate(k),s:(SK[S.lang][m]||[])[i]}}).filter(e=>e.s)}
 function diary(){
- const x=t(),list=[...S.diary].sort((a,b)=>b.ts-a.ts);
+ const x=t(),list=[...S.diary,...skEvents().map(e=>({d:e.d,sk:e,ts:pd(e.d).getTime()+1}))].sort((a,b)=>b.d<a.d?-1:b.d>a.d?1:b.ts-a.ts);
  return `<div class="hero"><h1>${x.diaryTitle}</h1>${IMG('tea')}</div>
  <form class="card" id="dForm"><label class="lbl" for="dt">${x.date}</label><input type="date" id="dt" value="${iso(today())}">
  <label class="lbl" for="dx">${x.diaryTitle}</label><textarea id="dx" placeholder="${x.diaryPh}" required maxlength="2000"></textarea>
  <label class="lbl">${x.moodQ}</label><div class="moods">${MOODS.map((e,i)=>`<button type="button" data-mood="${i}" class="${i==mood?'on':''}" aria-label="${x.moodL[i]}">${e}</button>`).join('')}</div>
  <button class="btn" style="margin-top:12px">${x.save}</button></form>
- <div class="card">${list.length?list.map(r=>`<div class="entry"><div class="row" style="justify-content:space-between"><span class="sub">${fmt(pd(r.d))}</span><span><span class="mood" role="img" aria-label="${x.moodL[r.m]||''}">${MOODS[r.m]||''}</span><button class="icon" data-deld="${r.ts}" aria-label="${x.del}">×</button></span></div><p style="white-space:pre-wrap">${esc(r.x)}</p></div>`).join(''):`<p class="sub">${x.noEntries}</p>`}</div>${disc()}`;
+ <div class="card">${list.length?list.map(r=>r.sk?`<div class="entry"><div class="row" style="justify-content:space-between"><span class="sub">${fmt(pd(r.d))}</span><span class="pill g">⭐ ${x.skillsM}</span></div><p><b>${r.sk.s}</b></p>${skNote(r.sk.k)}</div>`:`<div class="entry"><div class="row" style="justify-content:space-between"><span class="sub">${fmt(pd(r.d))}</span><span><span class="mood" role="img" aria-label="${x.moodL[r.m]||''}">${MOODS[r.m]||''}</span><button class="icon" data-deld="${r.ts}" aria-label="${x.del}">×</button></span></div><p style="white-space:pre-wrap">${esc(r.x)}</p></div>`).join(''):`<p class="sub">${x.noEntries}</p>`}</div>${disc()}`;
 }
 
 function weeksList(){
@@ -347,19 +358,20 @@ function weeksList(){
 
 function report(){
  const x=t(),wkAgo=addD(today(),-7),dn=S.diary.filter(r=>pd(r.d)>wkAgo).length;
- let feats,title,nextTxt;
+ let feats,title,nextTxt,newTxt='';
  const F=(c,v,l)=>`<div class="feat"><i class="c${c}">${v}</i><span>${l}</span></div>`;
  if(S.mode=='preg'){const w=pregWeek(),sz=sizeFor(w),nz=sizeFor(w+1),st=stageFor(w+1)[S.lang=='ru'?1:2];title=`${w} ${x.week}`;
   feats=F(2,w,x.weekOf)+F(0,sz?Math.round(sz[3]):'—',`${x.len}, ${x.cm}`)+F(1,dn,x.rDiary);
   nextTxt=`${w+1} ${x.week}: ${nz?(S.lang=='ru'?nz[1]:nz[2])+'. ':''}${st.b}`;
  }else{const m=ageMonths(),mm=Math.min(12,m+1),sk=Object.keys(S.skills).filter(k=>S.skills[k]).length,vd=Object.values(S.vac).filter(Boolean).length,lm=lastMeas(),nsk=SK[S.lang][Math.min(12,mm+1)]||[];
   title=`${esc(S.name||x.baby)} · ${Math.floor(ageDays()/7)} ${x.w}`;
-  const ago=lm?dd(pd(lm.d),today()):0,idn=illDaysInWeek();feats=F(0,dn,x.rDiary)+F(1,sk,x.rSkills)+F(2,vd,x.rVac)+(lm?(ago<=7?F(3,lm.w,`${x.kg} · ${zText('w',mAge(lm.d),lm.w)}`):F(3,ago,`${x.daysAgo}: ${x.measAgo.toLowerCase()}`)):'')+(idn?F(0,idn,x.rIll):'');
-  nextTxt=nsk.join(' · ');}
+  const ago=lm?dd(pd(lm.d),today()):0,idn=illDaysInWeek(),wsk=skEvents().filter(e=>pd(e.d)>wkAgo);feats=F(0,dn,x.rDiary)+F(1,wsk.length||sk,wsk.length?x.rSkWk:x.rSkills)+F(2,vd,x.rVac)+(lm?(ago<=7?F(3,lm.w,`${x.kg} · ${zText('w',mAge(lm.d),lm.w)}`):F(3,ago,`${x.daysAgo}: ${x.measAgo.toLowerCase()}`)):'')+(idn?F(0,idn,x.rIll):'');
+  newTxt=wsk.map(e=>`⭐ ${e.s} · ${ageAt(e.d).txt}`).join('<br>');nextTxt=nsk.filter((_,i)=>!S.skills[Math.min(12,mm+1)+'-'+i]).join(' · ')||'—';}
  return `<div class="report"><p class="sub">${fmt(wkAgo)} – ${fmt(today())}</p><img class="logo" src="img/logo.webp" alt="Momday"><div class="slogan">${S.lang=='ru'?'Забота с первых дней':'Ilk kunlardan ğamxörlik'}</div>
  <h1>${x.report}</h1><p style="font-weight:800;font-size:20px;margin:2px 0 0">${title}</p>
  <img class="pic" src="img/d/family.webp" alt="" style="width:86%;margin:12px auto 0;display:block">
  <div class="feats">${feats}</div>
+ ${newTxt?`<h3 style="border-bottom:1.5px solid var(--g);padding-bottom:6px">${x.rNew}</h3><p>${newTxt}</p>`:''}
  <h3 style="border-bottom:1.5px solid var(--g);padding-bottom:6px">${x.rNext}</h3><p>${nextTxt}</p></div>
  <p class="note">${x.rPdf}</p><div class="grid2"><button class="btn ghost" id="copyRep">${x.copy}</button><button class="btn" id="closeRep">${x.close}</button></div>`;
 }
@@ -416,7 +428,7 @@ document.addEventListener('click',e=>{
  if(d.skall){(SK[S.lang][+d.skall]||[]).forEach((_,i)=>S.skills[d.skall+'-'+i]=true);save();render();return}
  if(d.ck){chartKind=d.ck;render();return}
  if(d.mood){mood=+d.mood;document.querySelectorAll('[data-mood]').forEach(x=>x.classList.toggle('on',x==b));return}
- if(d.skill){S.skills[d.skill]=b.checked;save();render();return}
+ if(d.skill){const mon=+d.skill.split('-')[0];S.skills[d.skill]=b.checked?(mon>=Math.min(12,ageMonths()+1)?iso(today()):true):false;if(!b.checked)delete S.skills[d.skill];save();render();return}
  if(d.vac){S.vac[d.vac]=b.checked;if(b.checked){const pl=addD(pd(S.bd),VAC[d.vac][0]);S.vacD[d.vac]=iso(pl<today()?pl:today())}else delete S.vacD[d.vac];save();render();return}
  if(d.hseg){hSeg=d.hseg;render();return}
  if(d.deli){S.ill=S.ill.filter(r=>r.id!=d.deli);save();render();return}
@@ -435,6 +447,7 @@ document.addEventListener('click',e=>{
  if(b.id=='copyRep'){const txt=document.querySelector('.report').innerText;navigator.clipboard.writeText(txt).then(()=>toast(t().copied)).catch(()=>{});return}
 });
 document.addEventListener('change',e=>{
+ if(e.target.dataset.skdate){const k=e.target.dataset.skdate,v=e.target.value;if(S.skills[k]){S.skills[k]=/^\d{4}-\d\d-\d\d$/.test(v)&&v>=S.bd&&pd(v)<=today()?v:true;save();render()}return}
  if(e.target.dataset.vacdate&&e.target.value){S.vacD[e.target.dataset.vacdate]=e.target.value;save();render();return}
  if(e.target.id=='lmp'&&e.target.value){document.getElementById('edd').value=iso(addD(pd(e.target.value),280))}
 });

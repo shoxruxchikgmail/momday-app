@@ -73,6 +73,7 @@ header .icon{background:var(--bg);border:1.5px solid var(--g)}
 ul.clean{list-style:none;padding:0;margin:4px 0}
 ul.clean li{padding:9px 0;border-top:1px dashed var(--line);display:flex;gap:10px;align-items:flex-start}
 ul.clean li:first-child{border-top:0}
+ul.clean li>label{flex:1;min-width:0}
 .chk{appearance:none;flex:none;width:26px;height:26px;border:2px solid var(--g);border-radius:50%;margin:0;display:grid;place-content:center;background:#fffdf3}
 .chk:checked{background:var(--g)}.chk:checked::after{content:"✓";color:#fff;font-weight:900}
 label.lbl{display:block;font-weight:800;font-size:14px;margin:12px 0 4px;color:var(--gt)}
@@ -109,6 +110,8 @@ nav button.on{color:var(--gt)}nav button.on span{opacity:1;transform:scale(1.1)}
 svg.chart{width:100%;height:260px;display:block}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mute)}
 .legend i{display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:4px;vertical-align:middle}
+.sknote{flex-basis:100%;margin:4px 0 2px 44px}
+.sknote .sub{margin:0}
 .months{display:flex;gap:6px;overflow-x:auto;padding:4px 2px 8px}
 .months button{flex:none;border:1.5px solid var(--g);background:transparent;border-radius:99px;min-height:44px;padding:0 16px;font-weight:800;color:var(--g)}
 .months button.on{background:var(--g);color:#fff}
