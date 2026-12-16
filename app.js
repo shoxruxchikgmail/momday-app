@@ -14,7 +14,7 @@ ru:{
  week:'неделя',weekOf:'неделя из 40',tri:['1-й триместр','2-й триместр','3-й триместр'],step:'этап',leftAt:'С начала этой недели до встречи',yourWeek:'Это ваша неделя сегодня',backWeek:'Вернуться к моей неделе',prep:'организм готовится',cell:'крошечная клеточка',left:'До встречи осталось',days:'дн.',
  size:'Малыш размером с',len:'Рост',wt:'Вес',cm:'см',g:'г',kg:'кг',baby:'Малыш',mom:'Мама',todo:'Важно на этой неделе',
  born:'Малыш родился!',bornS:'Переключить на календарь малыша',
- age:'Возраст',m:'мес',w:'нед',d:'дн.',skills:'Умелки этого месяца',skillsS:'Отмечайте, что уже получается. Каждый малыш развивается в своём темпе.',
+ age:'Возраст',m:'мес',w:'нед',d:'дн.',skills:'Умелки этого месяца',skillsM:'Умелки',skPast:'Малыш уже подрос? Выберите прошлый месяц выше и отметьте, что он уже умеет.',skAll:'Отметить все',skDone:'отмечено',skillsS:'Отмечайте, что уже получается. Каждый малыш развивается в своём темпе.',
  nextVac:'Ближайшая прививка',allVac:'Весь календарь',lastM:'Последний замер',addM:'Добавить замер',noM:'Замеров пока нет',
  report:'Итоги недели',reportS:'Красивая сводка, которую бот будет присылать каждое воскресенье',open:'Открыть',
  weight:'Вес',height:'Рост',date:'Дата',save:'Сохранить',del:'Удалить',inNorm:'в пределах нормы ВОЗ',low:'ниже нормы ВОЗ: обсудите с педиатром',high:'выше нормы ВОЗ: обсудите с педиатром',
@@ -41,7 +41,7 @@ uz:{
  week:'hafta',weekOf:'hafta, 40 tadan',tri:['1-trimestr','2-trimestr','3-trimestr'],step:'bosqiç',leftAt:'Şu hafta boşidan uçraşuvgaça',yourWeek:'Bugun sizning haftangiz',backWeek:'Mening haftamga qaytiş',prep:'organizm tayyorlanmoqda',cell:'jajji hujayra',left:'Uçraşuvgaça qoldi',days:'kun',
  size:'Çaqaloq kattaligi',len:'Böyi',wt:'Vazni',cm:'sm',g:'g',kg:'kg',baby:'Çaqaloq',mom:'Ona',todo:'Şu haftada muhim',
  born:'Çaqaloq tuğildi!',bornS:'Çaqaloq taqvimiga ötiş',
- age:'Yoşi',m:'oy',w:'hafta',d:'kun',skills:'Şu oyning könikmalari',skillsS:'Nima uddalayotganini belgilang. Har bir çaqaloq öz sur’atida rivojlanadi.',
+ age:'Yoşi',m:'oy',w:'hafta',d:'kun',skills:'Şu oyning könikmalari',skillsM:'Könikmalar',skPast:'Çaqaloq allaqaçon ulğaydimi? Yuqorida ötgan oyni tanlang va u nimalarni uddalashini belgilang.',skAll:'Hammasini belgilash',skDone:'belgilandi',skillsS:'Nima uddalayotganini belgilang. Har bir çaqaloq öz sur’atida rivojlanadi.',
  nextVac:'Navbatdagi emlaş',allVac:'Butun taqvim',lastM:'Oxirgi ölçov',addM:'Ölçov qöşiş',noM:'Hali ölçovlar yöq',
  report:'Hafta yakunlari',reportS:'Bot har yakşanba yuboradigan çiroyli xulosa',open:'Oçiş',
  weight:'Vazn',height:'Böy',date:'Sana',save:'Saqlaş',del:'Öçiriş',inNorm:'JSST meyori doirasida',low:'JSST meyoridan past: pediatr bilan maslahatlaşing',high:'JSST meyoridan yuqori: pediatr bilan maslahatlaşing',
@@ -215,6 +215,13 @@ function lastMeas(){return [...S.meas].sort((a,b)=>a.d<b.d?-1:1).pop()}
 function zText(kind,ageM,val){const tb=WHO[(kind=='w'?'wfa_':'lhfa_')+(S.sex=='boy'?'boys':'girls')];const r=tb[Math.min(36,Math.round(ageM))];if(!r)return'';return val<r[0]?t().low:val>r[2]?t().high:t().inNorm}
 function mAge(d){return dd(pd(S.bd),pd(d))/30.4375}
 
+function skillsCard(cur){
+ const x=t(),sm=skM&&skM<=cur?skM:cur,sk=SK[S.lang][sm]||[];
+ const cnt=k=>(SK[S.lang][k]||[]).filter((_,i)=>S.skills[k+'-'+i]).length;
+ const past=Array.from({length:cur-1},(_,i)=>i+1),noPast=cur>1&&past.every(k=>!cnt(k));
+ const chips=cur>1?`<div class="months">${Array.from({length:cur},(_,i)=>i+1).map(k=>{const n=(SK[S.lang][k]||[]).length,c=cnt(k);return `<button data-skm="${k}" class="${k==sm?'on':''}">${k} ${x.m}${c?` · ${c}/${n}`:''}</button>`}).join('')}</div>`:'';
+ return `<div class="card"><h3>${sm==cur?x.skills:x.skillsM} · ${sm} ${x.m}</h3><p class="sub">${x.skillsS}</p>${chips}${noPast&&sm==cur?`<p class="sub" style="background:var(--yl);border-radius:12px;padding:8px 10px">${x.skPast}</p>`:''}<ul class="clean">${sk.map((s,i)=>{const k=sm+'-'+i;return `<li><input type="checkbox" class="chk" id="sk${k}" data-skill="${k}" ${S.skills[k]?'checked':''}><label for="sk${k}">${s}</label></li>`}).join('')}</ul>${sm<cur&&cnt(sm)<sk.length?`<button class="btn ghost" data-skall="${sm}" style="margin-top:8px">${x.skAll}</button>`:''}</div>`;
+}
 function babyHome(){
  const x=t(),m=ageMonths(),days=ageDays(),wks=Math.floor(days/7),mm=Math.min(12,Math.max(1,m+1));
  const sk=SK[S.lang][mm]||[],nv=VAC.map((v,i)=>({v,i,d:addD(pd(S.bd),v[0])})).find(o=>!S.vac[o.i]),lm=lastMeas();
@@ -223,7 +230,7 @@ function babyHome(){
  ${illActive()?`<div class="card" style="background:var(--pl);border-color:var(--p)"><b>${x.illNow} ${fmt(pd(illActive().s))}</b><div class="grid2" style="margin-top:10px"><button class="btn" data-recover="${esc(illActive().id)}">${x.recovered}</button><button class="btn ghost" data-go="vac" data-hseg="ill">${x.segIll}</button></div></div>`:''}
  ${(!lm||dd(pd(lm.d),today())>30)&&ageDays()>14?`<div class="card" style="background:var(--bl);border-color:var(--b)"><b>${x.measDue}</b><p class="sub">${x.measDueS}${lm?` ${x.measAgo}: ${dd(pd(lm.d),today())} ${x.daysAgo}.`:''}</p><button class="btn" data-go="growth">${x.addM}</button></div>`:''}
  <div class="card" style="background:var(--yl);border-color:var(--y)"><div class="row" style="justify-content:space-between"><div><h3>${x.report}</h3><p class="sub" style="margin:4px 0 0">${x.reportS}</p></div></div><button class="btn y" id="openReport" style="margin-top:12px">${x.open}</button></div>
- <div class="card"><h3>${x.skills} · ${mm} ${x.m}</h3><p class="sub">${x.skillsS}</p><ul class="clean">${sk.map((s,i)=>{const k=mm+'-'+i;return `<li><input type="checkbox" class="chk" id="sk${k}" data-skill="${k}" ${S.skills[k]?'checked':''}><label for="sk${k}">${s}</label></li>`}).join('')}</ul></div>
+ ${skillsCard(mm)}
  <div class="grid2">
   <div class="card" style="margin:0"><p class="sub">${x.nextVac}</p>${nv?`<h3>${S.lang=='ru'?nv.v[1]:VACUZ[nv.v[1]]}</h3><p class="sub">${fmt(nv.d)}${nv.d<today()?` <span class="pill p">${x.overdue}</span>`:''}</p>`:'—'}<button class="btn ghost" data-go="vac" style="margin-top:8px">${x.allVac}</button></div>
   <div class="card" style="margin:0"><p class="sub">${x.lastM}</p>${lm?`<h3>${lm.w} ${x.kg} · ${lm.h} ${x.cm}</h3><p class="sub">${fmt(pd(lm.d))}</p>`:`<h3>${x.noM}</h3>`}<button class="btn ghost" data-go="growth" style="margin-top:8px">${x.addM}</button></div>
@@ -263,7 +270,7 @@ function drawChart(){
 }
 
 const EXTRA={ru:['Грипп','Ветряная оспа','Гепатит A','Менингококковая инфекция','Клещевой энцефалит','Пневмококк (доп. доза)','Ротавирус (доп. доза)'],uz:['Gripp','Suvçeçak','Gepatit A','Meningokokk infeksiyasi','Kana ensefaliti','Pnevmokokk (qöşimça doza)','Rotavirus (qöşimça doza)']};
-let hSeg='vac',illOpen=false;
+let hSeg='vac',illOpen=false,skM=null;
 function vac(){
  const x=t(),td=today();let nextFound=false,shift=false,shown=false;
  const items=VAC.map((v,i)=>({k:'n'+i,d:addD(pd(S.bd),v[0]),n:S.lang=='ru'?v[1]:VACUZ[v[1]],s:S.lang=='ru'?v[2]:v[3],done:!!S.vac[i],vi:i}))
@@ -381,6 +388,7 @@ function render(){
  document.getElementById('navin').innerHTML=tb.map(k=>`<button data-go="${k}" class="${k==tab&&!showReport?'on':''}"><span class="c${NAVC[k]}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICON[k]}</svg></span>${t().tabs[k]}</button>`).join('');
  if(tab=='growth')drawChart();
  deco();
+ document.querySelectorAll('.months button.on').forEach(b=>{const m=b.parentElement;m.scrollLeft=b.offsetLeft-m.offsetLeft-(m.clientWidth-b.offsetWidth)/2});
  if(tab=='home'&&S.mode=='preg'){const b=document.querySelector('#wk .on');if(b)b.scrollIntoView({inline:'center',block:'nearest'})}
 }
 function deco(){
@@ -404,9 +412,11 @@ document.addEventListener('click',e=>{
  if(d.go){if(d.hseg)hSeg=d.hseg;tab=d.go;showReport=false;confirmReset=false;render();scrollTo(0,0);return}
  if(d.week){selWeek=+d.week;render();return}
  if(d.month){selMonth=d.month;render();return}
+ if(d.skm){skM=+d.skm;render();return}
+ if(d.skall){(SK[S.lang][+d.skall]||[]).forEach((_,i)=>S.skills[d.skall+'-'+i]=true);save();render();return}
  if(d.ck){chartKind=d.ck;render();return}
  if(d.mood){mood=+d.mood;document.querySelectorAll('[data-mood]').forEach(x=>x.classList.toggle('on',x==b));return}
- if(d.skill){S.skills[d.skill]=b.checked;save();return}
+ if(d.skill){S.skills[d.skill]=b.checked;save();render();return}
  if(d.vac){S.vac[d.vac]=b.checked;if(b.checked){const pl=addD(pd(S.bd),VAC[d.vac][0]);S.vacD[d.vac]=iso(pl<today()?pl:today())}else delete S.vacD[d.vac];save();render();return}
  if(d.hseg){hSeg=d.hseg;render();return}
  if(d.deli){S.ill=S.ill.filter(r=>r.id!=d.deli);save();render();return}
