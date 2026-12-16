@@ -27,7 +27,6 @@ ru:{
  settings:'Настройки',reset:'Начать заново',resetQ:'Удалить все данные на этом устройстве?',yes:'Да, удалить',no:'Отмена',editProfile:'Профиль',
  copied:'Скопировано',copy:'Скопировать текст',close:'Закрыть',
  rTitle:'Неделя',rSkWk:'новых умелок',rNew:'Новое на этой неделе',rDiary:'записей в дневнике',rSkills:'новых умелок',rVac:'прививок сделано',rNext:'Что ждёт на следующей неделе',rPdf:'В рабочей версии бот пришлёт это PDF-файлом или коротким роликом в Telegram.',
- proto:'Прототип. Тексты ждут проверки врача.',
  weeksTitle:'Беременность по неделям',stage:'Что происходит',forMom:'Маме',checks:'Обследования',
 },
 uz:{
@@ -53,7 +52,6 @@ uz:{
  settings:'Sozlamalar',reset:'Qaytadan boşlaş',resetQ:'Şu qurilmadagi barça ma’lumotlar öçirilsinmi?',yes:'Ha, öçirilsin',no:'Bekor qiliş',editProfile:'Profil',
  copied:'Nusxa olindi',copy:'Matndan nusxa oliş',close:'Yopiş',
  rTitle:'Hafta',rSkWk:'yangi könikma',rNew:'Bu hafta yangilik',rDiary:'ta kundalik yozuvi',rSkills:'ta yangi könikma',rVac:'ta emlaş qilindi',rNext:'Keyingi haftada nima kutmoqda',rPdf:'Işçi versiyada bot buni Telegramda PDF fayl yoki qisqa video qilib yuboradi.',
- proto:'Prototip. Matnlar şifokor tekşiruvini kutmoqda.',
  weeksTitle:'Homiladorlik haftama-hafta',stage:'Nima bölyapti',forMom:'Onaga',checks:'Tekşiruvlar',
 }};
 
@@ -177,7 +175,7 @@ const ICON={home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1
 
 /* ---------- views ---------- */
 const head=()=>`<header><div class="brand"><img src="img/logo.webp" alt="Momday"><div class="tag">${S.lang=='ru'?'Забота с первых дней':'Ilk kunlardan ğamxörlik'}</div>${(S.mode||ob.mode)=='preg'?`<div class="tag tag2">${S.lang=='ru'?'…и ещё раньше':'…va undan ham oldinroq'}</div>`:''}</div><div class="row" style="gap:6px"><div class="lang">${['ru','uz'].map(l=>`<button data-lang="${l}" class="${S.lang==l?'on':''}">${l.toUpperCase()}</button>`).join('')}</div>${S.mode?`<button class="icon" id="gear" aria-label="${t().settings}"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>`:''}</div></header>`;
-const disc=()=>`<div class="disc">${t().disc}</div><p class="proto">${t().proto}</p>`;
+const disc=()=>`<div class="disc">${t().disc}</div>`;
 
 function onboarding(){
  const x=t();
