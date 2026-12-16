@@ -10,7 +10,7 @@ ru:{
  edd:'Предполагаемая дата родов (ПДР)',lmp:'или первый день последних месячных',name:'Имя малыша',bd:'Дата рождения',sex:'Пол',boy:'Мальчик',girl:'Девочка',
  start:'Начать',next:'Дальше',disc:'Momday не заменяет консультацию врача. Все решения о здоровье мамы и малыша принимайте вместе с педиатром или акушером-гинекологом.',
  privacy:'Данные хранятся только на этом устройстве.',
- tabs:{home:'Главная',weeks:'Недели',growth:'Рост',vac:'Прививки',food:'Прикорм',diary:'Дневник'},
+ tabs:{home:'Главная',weeks:'Недели',growth:'Рост',vac:'Здоровье',food:'Прикорм',diary:'Дневник'},
  week:'неделя',weekOf:'неделя из 40',tri:['1-й триместр','2-й триместр','3-й триместр'],step:'этап',leftAt:'С начала этой недели до встречи',yourWeek:'Это ваша неделя сегодня',backWeek:'Вернуться к моей неделе',prep:'организм готовится',cell:'крошечная клеточка',left:'До встречи осталось',days:'дн.',
  size:'Малыш размером с',len:'Рост',wt:'Вес',cm:'см',g:'г',kg:'кг',baby:'Малыш',mom:'Мама',todo:'Важно на этой неделе',
  born:'Малыш родился!',bornS:'Переключить на календарь малыша',
@@ -20,7 +20,7 @@ ru:{
  weight:'Вес',height:'Рост',date:'Дата',save:'Сохранить',del:'Удалить',inNorm:'в пределах нормы ВОЗ',low:'ниже нормы ВОЗ: обсудите с педиатром',high:'выше нормы ВОЗ: обсудите с педиатром',
  chartW:'Вес по возрасту, кг',chartH:'Рост по возрасту, см',band:'Норма ВОЗ (от −2 до +2 SD)',median:'Середина нормы',yours:'Ваш малыш',
  vacTitle:'Календарь прививок',vacSub:'Национальный календарь Узбекистана. Даты рассчитаны от дня рождения, точный день назначает поликлиника.',
- done:'Сделано',mine:'своя',addVac:'Добавить прививку сверх календаря',addVacS:'Прививки национального календаря уже в списке ниже. Здесь добавляйте дополнительные: платные или по назначению врача. Они встанут в список по дате.',vacName:'Название',vacPh:'Например, грипп',vacNote:'Заметка',vacDoneQ:'Уже сделана',soon:'Скоро',late:'Пора сделать',plan:'План',vacSrc:'Источник: Санэпиднадзор РУз, 23.09.2026. Календарь может дополняться.',
+ done:'Сделано',overdue:'Просрочена',doneOn:'Сделано',changeDate:'дата прививки',shiftNote:'Прошлая прививка сдвинулась: дату этой назначит педиатр. Между дозами нужен интервал не меньше 4 недель.',illVacNote:'Недавно болели: дату ближайшей прививки определяет педиатр.',segVac:'Прививки',segIll:'Болезни',illTitle:'Болезни',illAdd:'Записать болезнь',illS:'Записи для врача. Приложение не ставит диагноз и не советует лечение.',illStart:'Началось',illEnd:'Закончилось',illOngoing:'Ещё болеем',illSym:'Что было',illT:'Макс. температура, °C',illMed:'Лекарства (по назначению врача)',illNote:'Заметки с приёма',illNone:'Записей о болезнях нет. И пусть так будет!',illNow:'Болеем с',illDays:'дн.',recovered:'Выздоровели',sym:{fever:'Температура',nose:'Насморк',cough:'Кашель',rash:'Сыпь',diar:'Понос',vomit:'Рвота',other:'Другое'},illFood:'Во время болезни новые продукты не вводим: подождите несколько дней после выздоровления.',measDue:'Были у педиатра? Внесите рост и вес',measDueS:'Обычно в первый год малыша взвешивают и меряют раз в месяц.',measAgo:'Последний замер',daysAgo:'дн. назад',rIll:'дн. болели',mine:'своя',addVac:'Добавить прививку сверх календаря',addVacS:'Прививки национального календаря уже в списке ниже. Здесь добавляйте дополнительные: платные или по назначению врача. Они встанут в список по дате.',vacName:'Название',vacPh:'Например, грипп',vacNote:'Заметка',vacDoneQ:'Уже сделана',soon:'Скоро',late:'Пора сделать',plan:'План',vacSrc:'Источник: Санэпиднадзор РУз, 23.09.2026. Календарь может дополняться.',
  foodTitle:'Календарь прикорма',foodSub:'По рекомендациям ВОЗ и ЮНИСЕФ, из брошюры Momday «Календарь прикорма».',ready:'Как понять, что малыш готов',rulesH:'Как вводить новый продукт',
  pre6:'До 6 месяцев малышу нужно только грудное молоко. Прикорм начинаем около 6 месяцев, после разговора с педиатром.',
  diaryTitle:'Мой дневник',diaryPh:'Что сегодня было? Первая улыбка, новый продукт, как спали…',moodQ:'Настроение',moodL:['Грустно','Так себе','Нормально','Хорошо','Прекрасно'],noEntries:'Записей пока нет. Первая запись — самая ценная.',
@@ -37,7 +37,7 @@ uz:{
  edd:'Taxminiy tuğruq sanasi',lmp:'yoki oxirgi hayzning birinçi kuni',name:'Çaqaloq ismi',bd:'Tuğilgan sana',sex:'Jinsi',boy:'Öğil bola',girl:'Qiz bola',
  start:'Boşlaş',next:'Keyingisi',disc:'Momday şifokor maslahatining örnini bosmaydi. Ona va çaqaloq sağliği haqidagi barça qarorlarni pediatr yoki akuşer-ginekolog bilan birga qabul qiling.',
  privacy:'Ma’lumotlar faqat şu qurilmada saqlanadi.',
- tabs:{home:'Asosiy',weeks:'Haftalar',growth:'Böy',vac:'Emlaşlar',food:'Ovqat',diary:'Kundalik'},
+ tabs:{home:'Asosiy',weeks:'Haftalar',growth:'Böy',vac:'Sağliq',food:'Ovqat',diary:'Kundalik'},
  week:'hafta',weekOf:'hafta, 40 tadan',tri:['1-trimestr','2-trimestr','3-trimestr'],step:'bosqiç',leftAt:'Şu hafta boşidan uçraşuvgaça',yourWeek:'Bugun sizning haftangiz',backWeek:'Mening haftamga qaytiş',prep:'organizm tayyorlanmoqda',cell:'jajji hujayra',left:'Uçraşuvgaça qoldi',days:'kun',
  size:'Çaqaloq kattaligi',len:'Böyi',wt:'Vazni',cm:'sm',g:'g',kg:'kg',baby:'Çaqaloq',mom:'Ona',todo:'Şu haftada muhim',
  born:'Çaqaloq tuğildi!',bornS:'Çaqaloq taqvimiga ötiş',
@@ -47,7 +47,7 @@ uz:{
  weight:'Vazn',height:'Böy',date:'Sana',save:'Saqlaş',del:'Öçiriş',inNorm:'JSST meyori doirasida',low:'JSST meyoridan past: pediatr bilan maslahatlaşing',high:'JSST meyoridan yuqori: pediatr bilan maslahatlaşing',
  chartW:'Yoşga nisbatan vazn, kg',chartH:'Yoşga nisbatan böy, sm',band:'JSST meyori (−2 dan +2 SD gaça)',median:'Meyor örtasi',yours:'Sizning çaqalogingiz',
  vacTitle:'Emlaş taqvimi',vacSub:'Özbekiston milliy taqvimi. Sanalar tuğilgan kundan hisoblangan, aniq kunni poliklinika belgilaydi.',
- done:'Qilindi',mine:'özim',addVac:'Taqvimdan taşqari emlaş qöşiş',addVacS:'Milliy taqvim emlaşlari pastdagi röyxatda bor. Bu yerga qöşimçalarini kiriting: pullik yoki şifokor tayinlaganlarini. Ular röyxatga sana böyiça qöşiladi.',vacName:'Nomi',vacPh:'Masalan, gripp',vacNote:'Izoh',vacDoneQ:'Allaqaçon qilingan',soon:'Yaqinda',late:'Qiliş vaqti keldi',plan:'Reja',vacSrc:'Manba: ÖzR Sanitariya-epidemiologik xizmati, 23.09.2026. Taqvim töldirilişi mumkin.',
+ done:'Qilindi',overdue:'Muddati ötgan',doneOn:'Qilindi',changeDate:'emlaş sanasi',shiftNote:'Oldingi emlaş surildi: bu emlaş sanasini pediatr belgilaydi. Dozalar orasida kamida 4 hafta bölişi kerak.',illVacNote:'Yaqinda kasal böldi: navbatdagi emlaş sanasini pediatr belgilaydi.',segVac:'Emlaşlar',segIll:'Kasalliklar',illTitle:'Kasalliklar',illAdd:'Kasallikni yoziş',illS:'Şifokor uçun yozuvlar. Ilova taşxis qöymaydi va davolaşni maslahat bermaydi.',illStart:'Boşlandi',illEnd:'Tugadi',illOngoing:'Hali kasalmiz',illSym:'Nima böldi',illT:'Eng yuqori harorat, °C',illMed:'Dorilar (şifokor tayinlagan)',illNote:'Qabuldagi izohlar',illNone:'Kasallik haqida yozuvlar yöq. Şunday bölib qolsin!',illNow:'Kasalmiz:',illDays:'kun',recovered:'Tuzaldik',sym:{fever:'Harorat',nose:'Tumov',cough:'Yötal',rash:'Toşma',diar:'Içi ketiş',vomit:'Qusiş',other:'Boşqa'},illFood:'Kasallik paytida yangi mahsulot kiritmaymiz: tuzalgandan keyin bir necha kun kuting.',measDue:'Pediatrda böldingizmi? Böy va vaznni kiriting',measDueS:'Odatda birinçi yilda çaqaloq oyiga bir marta tortiladi va ölçanadi.',measAgo:'Oxirgi ölçov',daysAgo:'kun oldin',rIll:'kun kasal böldi',mine:'özim',addVac:'Taqvimdan taşqari emlaş qöşiş',addVacS:'Milliy taqvim emlaşlari pastdagi röyxatda bor. Bu yerga qöşimçalarini kiriting: pullik yoki şifokor tayinlaganlarini. Ular röyxatga sana böyiça qöşiladi.',vacName:'Nomi',vacPh:'Masalan, gripp',vacNote:'Izoh',vacDoneQ:'Allaqaçon qilingan',soon:'Yaqinda',late:'Qiliş vaqti keldi',plan:'Reja',vacSrc:'Manba: ÖzR Sanitariya-epidemiologik xizmati, 23.09.2026. Taqvim töldirilişi mumkin.',
  foodTitle:'Qöşimça ovqat taqvimi',foodSub:'JSST va YUNISEF tavsiyalari asosida, Momday «Qöşimça ovqat taqvimi» broşurasidan.',ready:'Çaqaloq tayyorligini qanday bilish mumkin',rulesH:'Yangi mahsulotni qanday kiritiş kerak',
  pre6:'6 oygaça çaqaloqqa faqat ona suti kerak. Qöşimça ovqatni taxminan 6 oyda, pediatr bilan maslahatlaşgandan keyin boşlaymiz.',
  diaryTitle:'Mening kundaligim',diaryPh:'Bugun nima böldi? Birinçi tabassum, yangi mahsulot, qanday uxladik…',moodQ:'Kayfiyat',moodL:['Ğamgin','Unçalik emas','Yaxşi','Juda yaxşi','Ajoyib'],noEntries:'Hali yozuvlar yöq. Birinçi yozuv eng qimmatlisi.',
@@ -142,7 +142,7 @@ const bellyStep=w=>w<=4?1:w<=9?2:w<=13?3:w<=18?4:w<=23?5:w<=27?6:w<=31?7:w<=36?8
 const KEY='momday.v1';
 let S;
 try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
-{const D={lang:'ru',mode:null,edd:'',name:'',bd:'',sex:'girl',meas:[],vac:{},cvac:[],skills:{},diary:[]};
+{const D={lang:'ru',mode:null,edd:'',name:'',bd:'',sex:'girl',meas:[],vac:{},vacD:{},cvac:[],ill:[],skills:{},diary:[]};
  const isD=v=>typeof v=='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v),obj=v=>v&&typeof v=='object'&&!Array.isArray(v)?v:{},arr=v=>Array.isArray(v)?v:[];
  S=Object.assign({},D,obj(S));
  if(!['ru','uz'].includes(S.lang))S.lang='ru';if(!['preg','baby',null].includes(S.mode))S.mode=null;if(!['boy','girl'].includes(S.sex))S.sex='girl';
@@ -151,6 +151,8 @@ try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
  S.meas=arr(S.meas).filter(r=>r&&isD(r.d)&&isFinite(+r.w)&&isFinite(+r.h)).map(r=>({id:String(r.id),d:r.d,w:+r.w,h:+r.h}));
  S.diary=arr(S.diary).filter(r=>r&&isD(r.d)&&typeof r.x=='string').map(r=>({ts:+r.ts||0,d:r.d,x:r.x.slice(0,2000),m:Math.max(0,Math.min(4,+r.m||0))}));
  S.cvac=arr(S.cvac).filter(c=>c&&isD(c.d)&&typeof c.n=='string').map(c=>({id:String(c.id),n:c.n.slice(0,60),d:c.d,note:String(c.note||'').slice(0,80),done:!!c.done}));
+ S.ill=arr(S.ill).filter(r=>r&&isD(r.s)).map(r=>({id:String(r.id),s:r.s,e:isD(r.e)?r.e:'',sy:arr(r.sy).filter(k=>typeof k=='string').slice(0,10),t:isFinite(+r.t)&&+r.t>0?+r.t:'',med:String(r.med||'').slice(0,120),note:String(r.note||'').slice(0,300)}));
+ S.vacD=Object.fromEntries(Object.entries(obj(S.vacD)).filter(([k,v])=>isD(v)));
  S.vac=obj(S.vac);S.skills=obj(S.skills);}
 let vOpen=false,tab='home',selWeek=null,selMonth=null,chartKind='w',ob={step:0,mode:null},mood=2,showReport=false,confirmReset=false;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
@@ -206,6 +208,9 @@ function pregHome(){
  <button class="btn ghost" id="born">${x.born} <span class="sub" style="display:block;font-weight:600">${x.bornS}</span></button>${disc()}`;
 }
 
+function illActive(){return S.ill.find(r=>!r.e)}
+function illRecent(){const td=today();return S.ill.some(r=>!r.e||dd(pd(r.e),td)<=14)}
+function illDaysInWeek(){const td=today(),from=addD(td,-6);let n=0;for(let d=from;d<=td;d=addD(d,1))if(S.ill.some(r=>pd(r.s)<=d&&(!r.e||pd(r.e)>=d)))n++;return n}
 function lastMeas(){return [...S.meas].sort((a,b)=>a.d<b.d?-1:1).pop()}
 function zText(kind,ageM,val){const tb=WHO[(kind=='w'?'wfa_':'lhfa_')+(S.sex=='boy'?'boys':'girls')];const r=tb[Math.min(36,Math.round(ageM))];if(!r)return'';return val<r[0]?t().low:val>r[2]?t().high:t().inNorm}
 function mAge(d){return dd(pd(S.bd),pd(d))/30.4375}
@@ -215,10 +220,12 @@ function babyHome(){
  const sk=SK[S.lang][mm]||[],nv=VAC.map((v,i)=>({v,i,d:addD(pd(S.bd),v[0])})).find(o=>!S.vac[o.i]),lm=lastMeas();
  const ageStr=m<3?`${wks} ${x.w}`:`${m} ${x.m}${days-Math.round(m*30.44)>0?' '+(days-Math.round(m*30.44))+' '+x.d:''}`;
  return `<div class="hero"><p class="sub" style="margin:0">${x.age}</p><div class="row" style="justify-content:space-between;align-items:flex-end"><div><h1 style="color:var(--ink)">${esc(S.name||x.baby)}</h1><div class="big" style="font-size:44px;margin-top:6px">${ageStr}</div></div><span class="pill p">${S.sex=='boy'?x.boy:x.girl}</span></div>${IMG(m>=6?'kasha':'stroller')}</div>
+ ${illActive()?`<div class="card" style="background:var(--pl);border-color:var(--p)"><b>${x.illNow} ${fmt(pd(illActive().s))}</b><div class="grid2" style="margin-top:10px"><button class="btn" data-recover="${esc(illActive().id)}">${x.recovered}</button><button class="btn ghost" data-go="vac" data-hseg="ill">${x.segIll}</button></div></div>`:''}
+ ${(!lm||dd(pd(lm.d),today())>30)&&ageDays()>14?`<div class="card" style="background:var(--bl);border-color:var(--b)"><b>${x.measDue}</b><p class="sub">${x.measDueS}${lm?` ${x.measAgo}: ${dd(pd(lm.d),today())} ${x.daysAgo}.`:''}</p><button class="btn" data-go="growth">${x.addM}</button></div>`:''}
  <div class="card" style="background:var(--yl);border-color:var(--y)"><div class="row" style="justify-content:space-between"><div><h3>${x.report}</h3><p class="sub" style="margin:4px 0 0">${x.reportS}</p></div></div><button class="btn y" id="openReport" style="margin-top:12px">${x.open}</button></div>
  <div class="card"><h3>${x.skills} · ${mm} ${x.m}</h3><p class="sub">${x.skillsS}</p><ul class="clean">${sk.map((s,i)=>{const k=mm+'-'+i;return `<li><input type="checkbox" class="chk" id="sk${k}" data-skill="${k}" ${S.skills[k]?'checked':''}><label for="sk${k}">${s}</label></li>`}).join('')}</ul></div>
  <div class="grid2">
-  <div class="card" style="margin:0"><p class="sub">${x.nextVac}</p>${nv?`<h3>${S.lang=='ru'?nv.v[1]:VACUZ[nv.v[1]]}</h3><p class="sub">${fmt(nv.d)}</p>`:'—'}<button class="btn ghost" data-go="vac" style="margin-top:8px">${x.allVac}</button></div>
+  <div class="card" style="margin:0"><p class="sub">${x.nextVac}</p>${nv?`<h3>${S.lang=='ru'?nv.v[1]:VACUZ[nv.v[1]]}</h3><p class="sub">${fmt(nv.d)}${nv.d<today()?` <span class="pill p">${x.overdue}</span>`:''}</p>`:'—'}<button class="btn ghost" data-go="vac" style="margin-top:8px">${x.allVac}</button></div>
   <div class="card" style="margin:0"><p class="sub">${x.lastM}</p>${lm?`<h3>${lm.w} ${x.kg} · ${lm.h} ${x.cm}</h3><p class="sub">${fmt(pd(lm.d))}</p>`:`<h3>${x.noM}</h3>`}<button class="btn ghost" data-go="growth" style="margin-top:8px">${x.addM}</button></div>
  </div>${disc()}`;
 }
@@ -256,16 +263,23 @@ function drawChart(){
 }
 
 const EXTRA={ru:['Грипп','Ветряная оспа','Гепатит A','Менингококковая инфекция','Клещевой энцефалит','Пневмококк (доп. доза)','Ротавирус (доп. доза)'],uz:['Gripp','Suvçeçak','Gepatit A','Meningokokk infeksiyasi','Kana ensefaliti','Pnevmokokk (qöşimça doza)','Rotavirus (qöşimça doza)']};
+let hSeg='vac',illOpen=false;
 function vac(){
- const x=t(),td=today();let nextFound=false;
+ const x=t(),td=today();let nextFound=false,shift=false,shown=false;
  const items=VAC.map((v,i)=>({k:'n'+i,d:addD(pd(S.bd),v[0]),n:S.lang=='ru'?v[1]:VACUZ[v[1]],s:S.lang=='ru'?v[2]:v[3],done:!!S.vac[i],vi:i}))
   .concat((S.cvac||[]).map(c=>({k:'c'+c.id,d:pd(c.d),n:esc(c.n),s:esc(c.note||''),done:!!c.done,cid:c.id})))
   .sort((a,b)=>a.d-b.d);
- const row=o=>{let cls='',tag=x.plan;
-  if(o.done){cls='done';tag=x.done}else if(!nextFound){nextFound=true;if(o.d<=td){cls='late';tag=x.late}else{cls='next';tag=x.soon}}
+ const row=o=>{let cls='',tag=x.plan,note='';
+  if(o.done){cls='done';tag=x.done}else if(o.d<td){cls='late';tag=x.overdue}else if(!nextFound){nextFound=true;cls='next';tag=x.soon}
+  if(!o.cid&&!o.done&&shift){shift=false;shown=true;note=`<div class="sub" style="color:var(--ink);background:var(--pl);border-radius:10px;padding:6px 10px;margin-top:6px">${x.shiftNote}</div>`}
+  if(!o.cid&&!shown){const late=o.done?(S.vacD[o.vi]&&dd(o.d,pd(S.vacD[o.vi]))>14):o.d<td;if(late)shift=true}
   const chk=o.cid?`data-cvac="${esc(o.cid)}"`:`data-vac="${o.vi}"`;
-  return `<div class="vac ${cls}"><div class="row"><div style="flex:1"><b>${o.n}</b>${o.cid?` <span class="pill c1" style="color:#fff">${x.mine}</span>`:''}<div class="sub">${o.s}</div><div class="sub">${fmt(o.d)} · <span class="pill ${o.done?'g':cls=='late'?'p':''}">${tag}</span>${o.cid?` <button class="icon" style="width:36px;height:36px;display:inline-grid;vertical-align:middle" data-delc="${esc(o.cid)}" aria-label="${x.del}">×</button>`:''}</div></div><input type="checkbox" class="chk" ${chk} ${o.done?'checked':''} aria-label="${x.done}"></div></div>`};
- return `<div class="hero"><h1>${x.vacTitle}</h1><p class="sub">${x.vacSub}</p>${IMG('ped')}</div>
+  const when=o.done&&!o.cid?`${x.doneOn} <input type="date" class="vd" data-vacdate="${o.vi}" value="${esc(S.vacD[o.vi]||iso(o.d))}" max="${iso(td)}" aria-label="${x.changeDate}">`:`${fmt(o.d)}`;
+  return `<div class="vac ${cls}"><div class="row"><div style="flex:1"><b>${o.n}</b>${o.cid?` <span class="pill c1" style="color:#fff">${x.mine}</span>`:''}<div class="sub">${o.s}</div><div class="sub">${when} · <span class="pill ${o.done?'g':cls=='late'?'p':''}">${tag}</span>${o.cid?` <button class="icon" style="width:36px;height:36px;display:inline-grid;vertical-align:middle" data-delc="${esc(o.cid)}" aria-label="${x.del}">×</button>`:''}</div>${note}</div><input type="checkbox" class="chk" ${chk} ${o.done?'checked':''} aria-label="${x.done}"></div></div>`};
+ const seg=`<div class="seg" style="margin:4px 0 10px"><button data-hseg="vac" class="${hSeg=='vac'?'on':''}">${x.segVac}</button><button data-hseg="ill" class="${hSeg=='ill'?'on':''}">${x.segIll}</button></div>`;
+ if(hSeg=='ill')return `<div class="hero"><h1>${x.illTitle}</h1><p class="sub">${x.illS}</p>${IMG('ped')}</div>${seg}${illView()}${disc()}`;
+ return `<div class="hero"><h1>${x.vacTitle}</h1><p class="sub">${x.vacSub}</p>${IMG('ped')}</div>${seg}
+ ${illRecent()?`<div class="card" style="background:var(--pl);border-color:var(--p)">${x.illVacNote}</div>`:''}
  <details class="card" ${vOpen?"open":""}><summary><h3>${x.addVac}</h3></summary><form id="vForm"><p class="sub" style="margin-top:10px">${x.addVacS}</p>
  <label class="lbl" for="vn">${x.vacName}</label><input type="text" id="vn" list="vlist" maxlength="60" required placeholder="${x.vacPh}"><datalist id="vlist">${EXTRA[S.lang].map(e=>`<option value="${e}">`).join('')}</datalist>
  <div class="grid2"><div><label class="lbl" for="vd">${x.date}</label><input type="date" id="vd" value="${iso(today())}" required></div><div><label class="lbl" for="vno">${x.vacNote}</label><input type="text" id="vno" maxlength="80"></div></div>
@@ -273,10 +287,27 @@ function vac(){
  <button class="btn" style="margin-top:12px">${x.save}</button></form></details>
  <div class="card">${items.map(row).join('')}<p class="note">${x.vacSrc}</p></div>${disc()}`;
 }
+const SYM=['fever','nose','cough','rash','diar','vomit','other'];
+function illView(){
+ const x=t(),list=[...S.ill].sort((a,b)=>a.s<b.s?1:-1),td=today();
+ return `<details class="card" ${illOpen||!S.ill.length?'open':''}><summary><h3>${x.illAdd}</h3></summary><form id="iForm">
+ <div class="grid2"><div><label class="lbl" for="is">${x.illStart}</label><input type="date" id="is" value="${iso(td)}" max="${iso(td)}" required></div><div><label class="lbl" for="ie">${x.illEnd}</label><input type="date" id="ie" max="${iso(td)}"></div></div>
+ <p class="note" style="margin-top:4px">${x.illOngoing}: ${S.lang=='ru'?'оставьте «Закончилось» пустым':'«Tugadi» ni böş qoldiring'}</p>
+ <label class="lbl">${x.illSym}</label><div class="row" style="gap:6px">${SYM.map(k=>`<label class="pill" style="display:inline-flex;gap:6px;align-items:center;min-height:40px;padding:6px 12px;background:var(--gl);cursor:pointer"><input type="checkbox" name="sy" value="${k}">${x.sym[k]}</label>`).join('')}</div>
+ <div class="grid2"><div><label class="lbl" for="it">${x.illT}</label><input type="number" id="it" step="0.1" min="35" max="43" inputmode="decimal"></div><div><label class="lbl" for="im">${x.illMed}</label><input type="text" id="im" maxlength="120"></div></div>
+ <label class="lbl" for="in">${x.illNote}</label><textarea id="in" maxlength="300" style="min-height:70px"></textarea>
+ <button class="btn" style="margin-top:12px">${x.save}</button></form></details>
+ <div class="card">${list.length?list.map(r=>{const end=r.e?pd(r.e):td,n=dd(pd(r.s),end)+1;
+  return `<div class="entry"><div class="row" style="justify-content:space-between"><b>${fmt(pd(r.s))}${r.e?' – '+fmt(pd(r.e)):''}</b><span>${r.e?`<span class="pill">${n} ${x.illDays}</span>`:`<span class="pill p">${x.illOngoing}</span>`}<button class="icon" data-deli="${esc(r.id)}" aria-label="${x.del}">×</button></span></div>
+  <div class="row" style="gap:6px;margin-top:4px">${r.sy.map(k=>`<span class="pill g">${x.sym[k]||''}</span>`).join('')}${r.t?`<span class="pill">${r.t} °C</span>`:''}</div>
+  ${r.med?`<p class="sub">${x.illMed}: ${esc(r.med)}</p>`:''}${r.note?`<p style="white-space:pre-wrap">${esc(r.note)}</p>`:''}
+  ${r.e?'':`<button class="btn ghost" data-recover="${esc(r.id)}" style="margin-top:6px">${x.recovered}</button>`}</div>`}).join(''):`<p class="sub">${x.illNone}</p>`}</div>`;
+}
 
 function food(){
  const x=t(),P=PK[S.lang],m=S.mode=='baby'?ageMonths():6,sel=selMonth||String(Math.min(12,Math.max(6,m))),M=P.months[sel];
  return `<div class="hero"><h1>${x.foodTitle}</h1><p class="sub">${x.foodSub}</p>${IMG('kasha')}</div>
+ ${S.mode=='baby'&&illActive()?`<div class="card" style="background:var(--pl);border-color:var(--p)">${x.illFood}</div>`:''}
  ${S.mode=='baby'&&m<6?`<div class="card" style="background:var(--gl)">${x.pre6}</div>`:''}
  <div class="months">${Object.keys(P.months).map(k=>`<button data-month="${k}" class="${k==sel?'on':''}">${k} ${x.m}</button>`).join('')}</div>
  <div class="card"><span class="pill">${sel} ${x.m}</span><h2 style="margin-top:8px">${M.t}</h2><p>${M.lead}</p>
@@ -316,7 +347,7 @@ function report(){
   nextTxt=`${w+1} ${x.week}: ${nz?(S.lang=='ru'?nz[1]:nz[2])+'. ':''}${st.b}`;
  }else{const m=ageMonths(),mm=Math.min(12,m+1),sk=Object.keys(S.skills).filter(k=>S.skills[k]).length,vd=Object.values(S.vac).filter(Boolean).length,lm=lastMeas(),nsk=SK[S.lang][Math.min(12,mm+1)]||[];
   title=`${esc(S.name||x.baby)} · ${Math.floor(ageDays()/7)} ${x.w}`;
-  feats=F(0,dn,x.rDiary)+F(1,sk,x.rSkills)+F(2,vd,x.rVac)+(lm?F(3,lm.w,`${x.kg} · ${zText('w',mAge(lm.d),lm.w)}`):'');
+  const ago=lm?dd(pd(lm.d),today()):0,idn=illDaysInWeek();feats=F(0,dn,x.rDiary)+F(1,sk,x.rSkills)+F(2,vd,x.rVac)+(lm?(ago<=7?F(3,lm.w,`${x.kg} · ${zText('w',mAge(lm.d),lm.w)}`):F(3,ago,`${x.daysAgo}: ${x.measAgo.toLowerCase()}`)):'')+(idn?F(0,idn,x.rIll):'');
   nextTxt=nsk.join(' · ');}
  return `<div class="report"><p class="sub">${fmt(wkAgo)} – ${fmt(today())}</p><img class="logo" src="img/logo.webp" alt="Momday"><div class="slogan">${S.lang=='ru'?'Забота с первых дней':'Ilk kunlardan ğamxörlik'}</div>
  <h1>${x.report}</h1><p style="font-weight:800;font-size:20px;margin:2px 0 0">${title}</p>
@@ -370,13 +401,16 @@ document.addEventListener('click',e=>{
  if(d.ob){ob.mode=d.ob;render();return}
  if(b.id=='obNext'&&ob.mode){ob.step=1;render();return}
  if(d.sex){S.sex=d.sex;document.querySelectorAll('[data-sex]').forEach(x=>x.classList.toggle('on',x==b));save();return}
- if(d.go){tab=d.go;showReport=false;confirmReset=false;render();scrollTo(0,0);return}
+ if(d.go){if(d.hseg)hSeg=d.hseg;tab=d.go;showReport=false;confirmReset=false;render();scrollTo(0,0);return}
  if(d.week){selWeek=+d.week;render();return}
  if(d.month){selMonth=d.month;render();return}
  if(d.ck){chartKind=d.ck;render();return}
  if(d.mood){mood=+d.mood;document.querySelectorAll('[data-mood]').forEach(x=>x.classList.toggle('on',x==b));return}
  if(d.skill){S.skills[d.skill]=b.checked;save();return}
- if(d.vac){S.vac[d.vac]=b.checked;save();render();return}
+ if(d.vac){S.vac[d.vac]=b.checked;if(b.checked){const pl=addD(pd(S.bd),VAC[d.vac][0]);S.vacD[d.vac]=iso(pl<today()?pl:today())}else delete S.vacD[d.vac];save();render();return}
+ if(d.hseg){hSeg=d.hseg;render();return}
+ if(d.deli){S.ill=S.ill.filter(r=>r.id!=d.deli);save();render();return}
+ if(d.recover){const r=S.ill.find(r=>r.id==d.recover);if(r){r.e=iso(today());save();render()}return}
  if(d.cvac){const c=(S.cvac||[]).find(c=>c.id==d.cvac);if(c){c.done=b.checked;save();render()}return}
  if(d.delc){S.cvac=(S.cvac||[]).filter(c=>c.id!=d.delc);save();render();return}
  if(d.delm){S.meas=S.meas.filter(r=>r.id!=d.delm);save();render();return}
@@ -385,12 +419,13 @@ document.addEventListener('click',e=>{
  if(b.id=='gear'){tab='settings';showReport=false;render();return}
  if(b.id=='reset'){confirmReset=true;render();return}
  if(b.id=='resetNo'){confirmReset=false;render();return}
- if(b.id=='resetYes'){const l=S.lang;S={lang:l,mode:null,edd:'',name:'',bd:'',sex:'girl',meas:[],vac:{},cvac:[],skills:{},diary:[]};save();tab='home';confirmReset=false;ob={step:0,mode:null};render();return}
+ if(b.id=='resetYes'){const l=S.lang;S={lang:l,mode:null,edd:'',name:'',bd:'',sex:'girl',meas:[],vac:{},vacD:{},cvac:[],ill:[],skills:{},diary:[]};save();tab='home';confirmReset=false;ob={step:0,mode:null};render();return}
  if(b.id=='openReport'){showReport=true;render();scrollTo(0,0);return}
  if(b.id=='closeRep'){showReport=false;render();return}
  if(b.id=='copyRep'){const txt=document.querySelector('.report').innerText;navigator.clipboard.writeText(txt).then(()=>toast(t().copied)).catch(()=>{});return}
 });
 document.addEventListener('change',e=>{
+ if(e.target.dataset.vacdate&&e.target.value){S.vacD[e.target.dataset.vacdate]=e.target.value;save();render();return}
  if(e.target.id=='lmp'&&e.target.value){document.getElementById('edd').value=iso(addD(pd(e.target.value),280))}
 });
 document.addEventListener('submit',e=>{
@@ -399,6 +434,7 @@ document.addEventListener('submit',e=>{
   if(ob.mode=='preg'){S.edd=document.getElementById('edd').value;if(!S.edd)return}
   else{S.name=document.getElementById('nm').value.trim();S.bd=document.getElementById('bd').value;if(!S.bd)return}
   S.mode=ob.mode;tab='home';selWeek=null;save();render();scrollTo(0,0);return}
+ if(f.id=='iForm'){const st=document.getElementById('is').value,en=document.getElementById('ie').value;if(!st)return;S.ill.push({id:String(Date.now()),s:st,e:en&&en>=st?en:'',sy:[...f.querySelectorAll('[name=sy]:checked')].map(c=>c.value),t:+document.getElementById('it').value||'',med:document.getElementById('im').value.trim(),note:document.getElementById('in').value.trim()});illOpen=false;save();render();toast('✓');return}
  if(f.id=='vForm'){const n=document.getElementById('vn').value.trim(),dv=document.getElementById('vd').value;if(!n||!dv)return;vOpen=false;(S.cvac=S.cvac||[]).push({id:String(Date.now()),n,d:dv,note:document.getElementById('vno').value.trim(),done:document.getElementById('vdone').checked});save();render();toast('✓');return}
  if(f.id=='mForm'){const r={id:String(Date.now()),d:document.getElementById('md').value,w:+(+document.getElementById('mw').value).toFixed(2),h:+(+document.getElementById('mh').value).toFixed(1)};if(!r.d)return;S.meas.push(r);save();render();toast('✓');return}
  if(f.id=='dForm'){const x=document.getElementById('dx').value.trim();if(!x)return;S.diary.push({ts:Date.now(),d:document.getElementById('dt').value||iso(today()),x,m:mood});save();render();toast('✓');return}
